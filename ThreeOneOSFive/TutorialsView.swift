@@ -30,7 +30,7 @@ private final class TutorialRemoteStore: ObservableObject {
 
     private let cache = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
         .appendingPathComponent("PatchHubTutorials", isDirectory: true)
-    private let allowedHost = FilzaLicense.patchHubBaseURL.host ?? "painel.proxysystem.org"
+    private let allowedHost = FilzaLicense.patchHubBaseURL.host ?? "ip4.proxysystem.org"
     private var refreshTask: Task<Void, Never>?
     private var streamTask: Task<Void, Never>?
     private var timer: Timer?
